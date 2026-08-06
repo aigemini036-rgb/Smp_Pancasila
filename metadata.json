@@ -1,0 +1,6 @@
+{
+  "name": "SMP Pancasila",
+  "description": "Website Resmi SMP Pancasila - Sekolah Berkarakter, Unggul, dan Berwawasan Global",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
